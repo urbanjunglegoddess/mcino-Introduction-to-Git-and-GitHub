@@ -1,0 +1,4 @@
+theia@theia-omegeadhunte:/home/project/mcino-Introduction-to-Git-and-GitHub$ git branch -vv
+* bug-fix-revert be44f1a [origin/bug-fix-revert] Added the curl commands for the review
+  bug-fix-typo   61bf38d [origin/bug-fix-typo] Changed the year of copyright for XYZ
+  main           61bf38d [origin/main: ahead 1] Changed the year of copyright for XYZ
